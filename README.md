@@ -116,7 +116,7 @@ Some observations:
 
 - Certain clusters showed high danceability and energy.
 - Some clusters contained more acoustic and slower songs.
-- PCA visualization clearly displayed cluster separation.
+- PCA visualization shows some grouping, but clusters overlap considerably, which matches the modest silhouette score of 0.2183 — the clusters are useful segments rather than sharply separated groups.
 
 ---
 
@@ -151,8 +151,23 @@ Example:
 
 ---
 
+---
+
+## ▶️ How to Run
+
+```bash
+git clone https://github.com/raginiboya/Amazon_Music_Clustering.git
+cd Amazon_Music_Clustering
+pip install -r requirements.txt
+jupyter notebook amazon_music_clustering.ipynb
+```
+
+The notebook reads `single_genre_artists.csv` from the repository root; place the dataset file there before running. The clustered output is saved as `clustered_music_dataset.csv`.
+
+---
+
 ## Author
 
-### Ragini
+### Ragini Boya
 
 Machine Learning & Data Science Project
